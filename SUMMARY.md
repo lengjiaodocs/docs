@@ -27,3 +27,4 @@
 * [❓FAQ](chang-jian-wen-ti/faq.md)
 * [🛠️手动更新订阅](chang-jian-wen-ti/geng-xin-ding-yue.md)
 * [🛠️重新购买服务后操作](chang-jian-wen-ti/zhong-xin-gou-mai-fu-wu-hou-cao-zuo.md)
+* [GPT 客户端反复重连解决方法](chang-jian-wen-ti/gpt-ke-hu-duan-fan-fu-zhong-lian-jie-jue-fang-fa.md)
