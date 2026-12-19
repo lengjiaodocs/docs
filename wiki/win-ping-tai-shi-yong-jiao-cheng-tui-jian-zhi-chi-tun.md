@@ -56,5 +56,7 @@ description: 适合Win平台所有程序，如 Win游戏，WhatsApp，Dmm游戏�
 <mark style="color:blue;">全局模式：所有网络流量都走代理，适合全部流量走代理的场景，</mark><mark style="color:blue;">**浪费流量**</mark><mark style="color:blue;">，不推荐</mark>
 {% endhint %}
 
-
+{% hint style="danger" %}
+<mark style="color:red;">Chatgpt，Gemini，Claude等，请使用 虚拟网卡 + 规则 模式</mark>
+{% endhint %}
 
