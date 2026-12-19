@@ -67,6 +67,10 @@ M系列：    [备份下载1](https://gh-proxy.org/https://github.com/LengJiaoSu
 {% endhint %}
 
 {% hint style="danger" %}
+<mark style="color:red;">Chatgpt，Gemini，Claude等，请使用 虚拟网卡 + 规则 模式</mark>
+{% endhint %}
+
+{% hint style="danger" %}
 <mark style="color:red;">启动链接后，如无法使用：系统设置 → 隐私与安全性 → 高级 → 需要管理员密码才能访问系统范围设置 → 关闭</mark>
 {% endhint %}
 
